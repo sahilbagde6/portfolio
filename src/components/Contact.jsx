@@ -309,6 +309,10 @@ export default function Contact() {
                 )}
               </button>
 
+              <p className="text-xs text-gray-500">
+                Your message and contact details are sent through FormSubmit to deliver your inquiry. Please don’t include sensitive personal or security information.
+              </p>
+
               {status === 'success' && (
                 <p role="status" className="text-green-400 text-sm">
                   Your message has been sent successfully!

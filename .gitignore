@@ -1,0 +1,18 @@
+# Installed packages and local tooling
+node_modules/
+.npm/
+.vite/
+
+# Local secrets and developer-only environment files
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build output is currently committed for the existing deployment workflow.
+# Revisit this once the hosting configuration is confirmed.
