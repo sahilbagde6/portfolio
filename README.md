@@ -18,6 +18,8 @@ npm run build
 npm run preview
 ```
 
+Dependencies are installed from `package-lock.json`; generated `node_modules/` is not part of the source project. The committed `dist/` snapshot is retained for the current deployment setup and should be removed only after the hosting workflow is confirmed.
+
 ## 🛠 Tech Stack
 
 - **React 18** — UI library
