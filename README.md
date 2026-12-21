@@ -24,6 +24,7 @@ npm run preview
 - **Tailwind CSS 3** — Utility-first CSS
 - **Framer Motion** — Animations
 - **Vite** — Build tool
+- **Vercel Analytics** — Page analytics
 - **React Icons** — Icon library
 
 ## 📁 Project Structure
@@ -39,6 +40,7 @@ sahil-portfolio/
 │   │   ├── Hero.jsx           # Hero/landing section
 │   │   ├── About.jsx          # About me section
 │   │   ├── Skills.jsx         # Skills & certifications
+│   │   ├── Research.jsx      # Research section
 │   │   ├── Projects.jsx       # Project showcase
 │   │   ├── Experience.jsx     # Timeline/experience
 │   │   ├── Contact.jsx        # Contact form & info
